@@ -17,7 +17,7 @@
   "author": "BunBase",
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^5.0.0",
+    "typescript": "^6.0.3",
     "vitest": "^0.34.0"
   },
   "dependencies": {
